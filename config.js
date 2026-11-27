@@ -1,6 +1,6 @@
 /* ===== EDIT EVERYTHING HERE ===== */
 window.TITAN = {
-  SERVER_IP: "domination-accrued.tun.ply.gg", SERVER_PORT: 25565, SERVER_VERSION: "Java 26.3", MAX_PLAYERS: 100,
+  SERVER_IP: "domination-accrued.tun.ply.gg", SERVER_PORT: 25565, SERVER_VERSION: "Java 26.3", MAX_PLAYERS: 200,
   DISCORD_URL: "#", DISCORD_GUILD_ID: "",      // guild id enables live member count (Server Settings > Widget)
   STORE_URL: "#",
   STATUS_API: "https://api.mcstatus.io/v2/status/java/",  // swap for your own API if you like
