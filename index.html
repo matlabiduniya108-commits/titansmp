@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TITAN SMP – Minecraft Survival Server</title>
+<meta name="description" content="Titan SMP is a Minecraft survival multiplayer server with PvP, economy, land claims, events and a friendly community. Join now.">
+<meta property="og:title" content="TITAN SMP – Build. Fight. Survive. Become a Titan."><meta name="theme-color" content="#07080d">
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#07080d;--p:#11131c;--line:#252b40;--pu:#8b5cf6;--bl:#38bdf8;--tx:#e8eaf4;--mu:#98a0b8;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--tx);font:500 18px/1.6 Rajdhani,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+h1,h2,h3{font-family:Silkscreen,"Courier New",monospace;margin:0;line-height:1.1}a{color:inherit}
+:focus-visible{outline:2px solid var(--bl);outline-offset:3px}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+#loader{position:fixed;inset:0;background:var(--bg);display:grid;place-items:center;z-index:99;font:24px Silkscreen,monospace;transition:opacity .5s}
+#loader span{animation:pulse 1s infinite alternate;color:var(--pu);text-shadow:0 0 20px var(--pu)}#loader.off{opacity:0;pointer-events:none}
+@keyframes pulse{to{opacity:.3}}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(7,8,13,.75);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font:20px Silkscreen,monospace;text-decoration:none;color:#fff;text-shadow:0 0 14px var(--pu)}
+nav{display:flex;gap:20px}nav a{text-decoration:none;color:var(--mu);font-weight:700}nav a:hover{color:#fff}
+#burger{display:none;background:none;border:1px solid var(--line);color:#fff;font-size:22px;padding:2px 12px;cursor:pointer}
+.hero{position:relative;min-height:92vh;display:grid;align-items:center;text-align:center;overflow:hidden;
+ background:radial-gradient(ellipse at 50% 0,rgba(139,92,246,.35),transparent 60%),radial-gradient(ellipse at 80% 90%,rgba(56,189,248,.18),transparent 55%),
+ repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 2px,transparent 2px 48px),repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 2px,transparent 2px 48px)}
+.hero::after{content:"";position:absolute;inset:-30%;background:conic-gradient(from 0deg at 50% 20%,transparent,rgba(139,92,246,.12),transparent 30%);animation:spin 18s linear infinite;pointer-events:none}
+@keyframes spin{to{transform:rotate(360deg)}}#fx{position:absolute;inset:0;width:100%;height:100%}
+.hero .w{position:relative;z-index:2}
+.hero h1{font-size:clamp(46px,12vw,120px);color:#fff;text-shadow:0 0 30px var(--pu),0 0 80px rgba(139,92,246,.6),4px 4px 0 #000}
+.tag{font-size:clamp(18px,3vw,26px);color:var(--mu);margin:16px 0 26px;letter-spacing:.04em}
+.pill{display:inline-flex;gap:10px;align-items:center;padding:6px 18px;border:1px solid var(--line);background:rgba(17,19,28,.7);backdrop-filter:blur(8px);font-weight:700;letter-spacing:.08em}
+.dot{width:11px;height:11px;border-radius:50%;background:#777}.on .dot{background:#34d399;box-shadow:0 0 12px #34d399;animation:pulse 1.2s infinite alternate}.off .dot{background:#f87171;box-shadow:0 0 12px #f87171}
+.ipbox{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin:26px 0 14px}
+.ip{font:18px Silkscreen,monospace;padding:12px 20px;background:rgba(0,0,0,.6);border:2px solid var(--line);word-break:break-all}
+.btn{font:700 18px Rajdhani,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:linear-gradient(#6d3ff0,#4c28b8);border:2px solid #a78bfa;padding:12px 26px;cursor:pointer;text-decoration:none;display:inline-block;box-shadow:0 0 18px rgba(139,92,246,.55),inset 0 -4px 0 rgba(0,0,0,.35);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 0 34px rgba(139,92,246,.9),inset 0 -4px 0 rgba(0,0,0,.35)}.btn.alt{background:linear-gradient(#1c2233,#10131d);border-color:var(--line);box-shadow:none}
+.big{font-size:22px;padding:16px 46px}.lbl{font:14px Silkscreen,monospace;color:var(--mu);margin-top:18px;letter-spacing:.1em}.lbl+.ipbox{margin-top:8px}#loader{animation:lf .5s 4s forwards}@keyframes lf{to{opacity:0;visibility:hidden}}
+section{padding:84px 0}h2{font-size:clamp(26px,5vw,42px);margin-bottom:12px;text-shadow:0 0 18px rgba(139,92,246,.5)}.sub{color:var(--mu);max-width:60ch;margin:0 0 32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.01));border:1px solid var(--line);padding:22px;backdrop-filter:blur(6px);transition:transform .2s,border-color .2s,box-shadow .2s}
+.card:hover{transform:translateY(-6px);border-color:var(--pu);box-shadow:0 10px 40px rgba(139,92,246,.25)}.card .ic{font-size:34px;margin-bottom:8px}.card h3{font-size:17px;margin-bottom:8px}.card p{margin:0;color:var(--mu)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.chip{border:1px solid var(--line);background:var(--p);padding:4px 16px;font-weight:700;cursor:pointer;color:var(--tx);font-family:inherit;font-size:16px}
+.chip.act{border-color:var(--bl);color:var(--bl);box-shadow:0 0 14px rgba(56,189,248,.35)}
+.tw{overflow-x:auto;border:1px solid var(--line);background:var(--p)}table{width:100%;border-collapse:collapse;min-width:560px}th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line)}th{color:var(--mu);font-size:14px;letter-spacing:.1em;text-transform:uppercase}
+tr:nth-child(1) td:first-child{color:#fbbf24}.note{color:var(--mu);font-size:15px;margin:10px 0}
+.price{font:18px Silkscreen,monospace;color:var(--bl);margin:10px 0}input[type=search]{background:var(--p);border:1px solid var(--line);color:#fff;padding:9px 14px;font:inherit;min-width:200px}
+.bar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:20px}
+ol.rules{list-style:none;padding:0;margin:0;display:grid;gap:10px;counter-reset:r}ol.rules li{counter-increment:r;padding:14px 18px;background:var(--p);border-left:4px solid var(--pu)}ol.rules li::before{content:counter(r) ". ";color:var(--pu);font-weight:800}
+.disc{text-align:center;background:radial-gradient(ellipse at center,rgba(88,101,242,.3),transparent 70%),var(--p);border:1px solid var(--line);padding:60px 20px}.disc .ic{font-size:64px}
+details{background:var(--p);border:1px solid var(--line);margin-bottom:10px;padding:14px 18px}summary{cursor:pointer;font-weight:800;font-size:19px}details p{color:var(--mu);margin:10px 0 0}
+footer{border-top:1px solid var(--line);padding:40px 0;color:var(--mu);background:#05060a}footer .w{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between}footer a{margin-right:14px}
+#toasts{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));display:grid;gap:8px;z-index:90}.toast{background:#1a1e2e;border:1px solid var(--pu);padding:10px 18px;box-shadow:0 0 20px rgba(139,92,246,.5);animation:in .3s}@keyframes in{from{transform:translateX(40px);opacity:0}}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media(max-width:760px){#burger{display:block}nav{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg);padding:16px 20px;border-bottom:1px solid var(--line)}nav.open{display:flex}section{padding:56px 0}}
+@media(prefers-reduced-motion:reduce){*,.hero::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="loader"><span>LOADING TITAN SMP...</span></div>
+<header><div class="w"><a class="logo" href="#home">TITAN SMP</a><button id="burger" aria-label="Menu">☰</button>
+<nav><a href="#about">About</a><a href="#features">Features</a><a href="#leaderboard">Leaderboard</a><a href="#store">Store</a><a href="#rules-s">Rules</a><a href="#discord">Discord</a><a href="#staff-s">Staff</a><a href="#faq-s">FAQ</a></nav></div></header>
+<main>
+<section class="hero" id="home"><canvas id="fx"></canvas><div class="w">
+<h1>TITAN SMP</h1><p class="tag">Build. Fight. Survive. Become a Titan.</p>
+<div class="pill" id="status"><span class="dot"></span><span id="st">CHECKING...</span><span>·</span><span id="pl">- / -</span></div>
+<div class="lbl">JAVA EDITION</div><div class="ipbox"><div class="ip" data-ip></div><button class="btn alt" id="copy">Copy IP</button></div>
+<div class="lbl">BEDROCK EDITION · PORT <span id="bport"></span></div><div class="ipbox"><div class="ip" id="bip"></div><button class="btn alt" id="bcopy">Copy IP</button></div>
+<button class="btn big" id="play">Play Now</button>
+<p class="note">Minecraft <span id="ver"></span></p></div></section>
+<section id="about"><div class="w"><h2>About Titan SMP</h2><p class="sub">Titan SMP is a Minecraft survival multiplayer server where you build your base, trade in a living economy, fight for glory and rise through the ranks with a community that has your back.</p><div class="chips" id="about-chips"></div></div></section>
+<section id="features"><div class="w"><h2>Server Features</h2><p class="sub">Everything you need for a long-lasting survival adventure.</p><div class="grid" id="feat"></div></div></section>
+<section id="leaderboard"><div class="w"><h2>Leaderboard</h2><p class="note" id="lbnote"></p>
+<div class="chips" id="tabs" style="margin:0 0 16px"><button class="chip act" data-t="kills">Top Kills</button><button class="chip" data-t="money">Top Money</button><button class="chip" data-t="playtime">Top Playtime</button></div>
+<div class="tw"><table id="lb"><thead><tr><th>Rank</th><th>Player</th><th>Kills</th><th>Deaths</th><th>Money</th><th>Playtime</th></tr></thead><tbody></tbody></table></div></div></section>
+<section id="store"><div class="w"><h2>Store</h2><p class="sub">Support the server and get cool perks. Prices are examples until you connect your store.</p>
+<div class="bar"><div class="chips" id="cats" style="margin:0"></div><input type="search" id="q" placeholder="Search items" aria-label="Search store"></div><div class="grid" id="shop"></div></div></section>
+<section id="rules-s"><div class="w"><h2>Rules</h2><p class="sub">Keep Titan SMP fun and fair for everyone.</p><ol class="rules" id="rules"></ol></div></section>
+<section id="discord"><div class="w"><div class="disc"><div class="ic">💬</div><h2>Join the Titan SMP Community</h2><p class="sub" style="margin:12px auto 22px" id="dm"></p><button class="btn big" id="dbtn">Join Discord</button></div></div></section>
+<section id="staff-s"><div class="w"><h2>Staff Team</h2><p class="sub">The people who keep Titan SMP running.</p><div class="grid" id="staff"></div></div></section>
+<section id="faq-s"><div class="w"><h2>FAQ</h2><div id="faq" style="margin-top:24px"></div></div></section>
+</main>
+<footer><div class="w"><div><div class="logo">TITAN SMP</div><p>IP: <span data-ip></span></p></div>
+<div><a href="#discord">Discord</a><a href="#store">Store</a><a href="#rules-s">Rules</a><a href="#faq-s">Terms</a><a href="#faq-s">Privacy Policy</a><p>© 2026 Titan SMP. Not affiliated with Mojang or Microsoft.</p></div></div></footer>
+<div id="toasts"></div>
+<script>/* ===== EDIT EVERYTHING HERE ===== */
+window.TITAN = {
+  SERVER_IP: "stallion-predictable.tun.ply.gg", SERVER_PORT: 25565, SERVER_VERSION: "Java 26.3", MAX_PLAYERS: 200,
+  BEDROCK_IP: "stallion-germans.tun.ply.gg", BEDROCK_PORT: 19132,
+  DISCORD_URL: "#", DISCORD_GUILD_ID: "",      // guild id enables live member count (Server Settings > Widget)
+  STORE_URL: "#",
+  STATUS_API: "https://api.mcstatus.io/v2/status/java/",  // swap for your own API if you like
+  LEADERBOARD_API: "",                           // your endpoint returning [{player,kills,deaths,money,playtime}]
+  features: [["⚔️","PvP","Fair fights, kill rewards and seasonal arenas."],["💰","Economy","Earn, trade and invest in a player-driven market."],["🏰","Land Claims","Protect your base from griefers."],["🧑‍🤝‍🧑","Community","Friendly players and active staff."],["🎁","Events","Hunts, build contests and tournaments."],["🏆","Leaderboards","Fight for the top of every ranking."],["🛒","Player Shop","Sell to other players around the clock."],["🎯","Custom Quests","Story quests with unique rewards."]],
+  about: ["Survival","Economy","PvP","Land protection","Custom features","Events","Community"],
+  rules: ["No cheating","No hacking","No exploits","No griefing outside allowed areas","No harassment","No spam","Respect other players","Staff decisions must be respected"],
+  staff: [["Owner","YourName"],["Admin","AdminName"],["Moderator","ModName"],["Helper","HelperName"]],
+  faq: [["What is Titan SMP?","A Minecraft survival multiplayer server built around PvP, economy and community."],["How do I join?","Open Minecraft Java Edition, choose Multiplayer, Add Server and paste the server IP."],["Is the server free?","Yes. Joining is free; the store is optional."],["What version does Titan SMP support?","Java Edition 26.3 (see the version badge at the top)."],["Is Bedrock supported?","Yes. Use the Bedrock IP and port 19132 shown on the home page."],["How do I contact staff?","Join our Discord and open a ticket, or message any online staff member."]],
+  store: [["Ranks","Titan Rank","Chat colour, kit and perks.","$9.99","👑"],["Ranks","Warrior Rank","Starter perks and a prefix.","$4.99","🛡️"],["Crates","Titan Crate","Random rare loot.","$2.99","📦"],["Keys","Vote Key Pack (5)","Five crate keys.","$5.99","🔑"],["Cosmetics","Flame Trail","Fire particles as you walk.","$3.49","🔥"],["Kits","Warrior Kit","Armor, tools and food.","$6.99","⚔️"],["Other","Claim Blocks +500","More land to protect.","$3.99","🏰"],["Other","Name Colour","Colour your name in chat.","$1.99","🎨"]],
+  sampleLeaderboard: [{player:"Player1",kills:312,deaths:98,money:152000,playtime:"148h"},{player:"Player2",kills:280,deaths:120,money:98000,playtime:"201h"},{player:"Player3",kills:190,deaths:60,money:310000,playtime:"96h"},{player:"Player4",kills:150,deaths:140,money:45000,playtime:"75h"},{player:"Player5",kills:90,deaths:30,money:210000,playtime:"310h"}]
+};
+</script><script>/* Service layer. Replace the bodies later; the UI only calls these three. */
+const API = {
+  async status() {                       // returns {online,players,max} or null if unreachable (never faked)
+    const c = TITAN, host = c.SERVER_PORT == 25565 ? c.SERVER_IP : c.SERVER_IP + ":" + c.SERVER_PORT;
+    try { const r = await fetch(c.STATUS_API + host); if (!r.ok) throw 0; const d = await r.json();
+      return { online: !!d.online, players: d.players ? d.players.online : 0, max: d.players ? d.players.max : c.MAX_PLAYERS };
+    } catch (e) { return null; }
+  },
+  async leaderboard() {                  // {sample:true} means demo data is being shown
+    if (TITAN.LEADERBOARD_API) { try { const r = await fetch(TITAN.LEADERBOARD_API); return { sample: false, data: await r.json() }; } catch (e) {} }
+    return { sample: true, data: TITAN.sampleLeaderboard };
+  },
+  async discord() {                      // online member count or null
+    if (!TITAN.DISCORD_GUILD_ID) return null;
+    try { const r = await fetch("https://discord.com/api/guilds/" + TITAN.DISCORD_GUILD_ID + "/widget.json"); return (await r.json()).presence_count; } catch (e) { return null; }
+  }
+};
+</script><script>const C = TITAN, $ = s => document.querySelector(s);
+const ip = C.SERVER_IP + (C.SERVER_PORT == 25565 ? "" : ":" + C.SERVER_PORT);
+const toast = m => { const t = document.createElement("div"); t.className = "toast"; t.textContent = m; $("#toasts").append(t); setTimeout(() => t.remove(), 2800); };
+const copy = async () => { try { await navigator.clipboard.writeText(ip); } catch (e) { const t = document.createElement("textarea"); t.value = ip; document.body.append(t); t.select(); try { document.execCommand("copy"); } catch (e2) {} t.remove(); } toast("Server IP copied: " + ip); };
+const link = (url, name) => url && url !== "#" ? window.open(url, "_blank", "noopener") : toast("Set " + name + " in config.js");
+document.querySelectorAll("[data-ip]").forEach(e => e.textContent = ip);
+$("#ver").textContent = C.SERVER_VERSION;
+$("#copy").onclick = copy;
+$("#bip").textContent = C.BEDROCK_IP; $("#bport").textContent = C.BEDROCK_PORT;
+$("#bcopy").onclick = async () => { try { await navigator.clipboard.writeText(C.BEDROCK_IP); } catch (e) { const t = document.createElement("textarea"); t.value = C.BEDROCK_IP; document.body.append(t); t.select(); try { document.execCommand("copy"); } catch (e2) {} t.remove(); } toast("Bedrock IP copied: " + C.BEDROCK_IP + " (port " + C.BEDROCK_PORT + ")"); }; $("#play").onclick = () => { copy(); toast("Paste it in Multiplayer > Add Server"); };
+$("#burger").onclick = () => $("nav").classList.toggle("open"); document.querySelectorAll("nav a").forEach(a => a.onclick = () => $("nav").classList.remove("open"));
+$("#dbtn").onclick = () => link(C.DISCORD_URL, "DISCORD_URL");
+$("#about-chips").innerHTML = C.about.map(a => `<span class="chip">${a}</span>`).join("");
+$("#feat").innerHTML = C.features.map(f => `<div class="card rv"><div class="ic">${f[0]}</div><h3>${f[1]}</h3><p>${f[2]}</p></div>`).join("");
+$("#rules").innerHTML = C.rules.map(r => `<li class="rv">${r}</li>`).join("");
+$("#staff").innerHTML = C.staff.map(s => `<div class="card rv"><div class="ic">🛡️</div><h3>${s[1]}</h3><p>${s[0]}</p></div>`).join("");
+$("#faq").innerHTML = C.faq.map(f => `<details class="rv"><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join("");
+/* store */
+let cat = "All", q = "";
+const cats = ["All", ...new Set(C.store.map(s => s[0]))];
+$("#cats").innerHTML = cats.map(c => `<button class="chip${c == "All" ? " act" : ""}" data-c="${c}">${c}</button>`).join("");
+const drawStore = () => { $("#shop").innerHTML = C.store.filter(s => (cat == "All" || s[0] == cat) && s[1].toLowerCase().includes(q)).map(s => `<div class="card"><div class="ic">${s[4]}</div><h3>${s[1]}</h3><p>${s[2]}</p><div class="price">${s[3]}</div><button class="btn buy">Buy</button></div>`).join("") || "<p class='note'>No items found.</p>"; };
+$("#cats").onclick = e => { if (e.target.dataset.c) { cat = e.target.dataset.c; document.querySelectorAll("#cats .chip").forEach(b => b.classList.toggle("act", b == e.target)); drawStore(); } };
+$("#q").oninput = e => { q = e.target.value.toLowerCase(); drawStore(); };
+$("#shop").onclick = e => { if (e.target.classList.contains("buy")) link(C.STORE_URL, "STORE_URL"); };
+drawStore();
+/* leaderboard */
+let lb = [], tab = "kills";
+const drawLb = () => { const rows = [...lb].sort((a, b) => (parseFloat(b[tab]) || 0) - (parseFloat(a[tab]) || 0)); $("#lb tbody").innerHTML = rows.map((r, i) => `<tr><td>#${i + 1}</td><td>${r.player}</td><td>${r.kills}</td><td>${r.deaths}</td><td>$${Number(r.money).toLocaleString()}</td><td>${r.playtime}</td></tr>`).join(""); };
+$("#tabs").onclick = e => { if (e.target.dataset.t) { tab = e.target.dataset.t; document.querySelectorAll("#tabs .chip").forEach(b => b.classList.toggle("act", b == e.target)); drawLb(); } };
+API.leaderboard().then(r => { lb = r.data; $("#lbnote").textContent = r.sample ? "Sample data. Set LEADERBOARD_API in config.js to show real stats." : ""; drawLb(); });
+/* status + discord */
+const setStatus = async () => { const s = await API.status(), p = $("#status");
+  if (!s) { p.className = "pill"; $("#st").textContent = "STATUS UNAVAILABLE"; $("#pl").textContent = "- / " + C.MAX_PLAYERS; return; }
+  p.className = "pill " + (s.online ? "on" : "off"); $("#st").textContent = s.online ? "ONLINE" : "OFFLINE"; $("#pl").textContent = s.online ? s.players + " / " + s.max + " players" : "0 / " + C.MAX_PLAYERS; };
+setStatus(); setInterval(setStatus, 60000);
+API.discord().then(n => $("#dm").textContent = n == null ? "Join to see members online" : n + " members online");
+/* effects */
+const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add("in")), { threshold: .12 });
+const observe = () => document.querySelectorAll(".rv:not(.in)").forEach(e => io.observe(e)); observe(); document.querySelectorAll("section h2,section .sub").forEach(e => e.classList.add("rv")); observe();
+addEventListener("load", () => setTimeout(() => $("#loader").classList.add("off"), 600));
+const cv = $("#fx"), x = cv.getContext("2d"); let ps = [];
+const sz = () => { cv.width = cv.offsetWidth; cv.height = cv.offsetHeight; }; sz(); addEventListener("resize", sz);
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  for (let i = 0; i < 55; i++) ps.push({ x: Math.random() * cv.width, y: Math.random() * cv.height, s: 1 + Math.random() * 3, v: .2 + Math.random() * .6, c: Math.random() > .5 ? "139,92,246" : "56,189,248" });
+  (function f() { x.clearRect(0, 0, cv.width, cv.height); ps.forEach(p => { p.y -= p.v; if (p.y < -5) { p.y = cv.height + 5; p.x = Math.random() * cv.width; } x.fillStyle = `rgba(${p.c},.7)`; x.fillRect(p.x, p.y, p.s, p.s); }); requestAnimationFrame(f); })();
+}
+</script>
+</body>
+</html>
