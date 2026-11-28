@@ -1,7 +1,21 @@
 /* ===== EDIT EVERYTHING HERE ===== */
 window.TITAN = {
-  SERVER_IP: "stallion-predictable.tun.ply.gg", SERVER_PORT: 25565, SERVER_VERSION: "Java 26.3", MAX_PLAYERS: 200,
-  BEDROCK IP:"stallion-germans.tun.ply.gg", SERVER_PORT: 19132,
+ window.TITAN = {
+  // ---- JAVA ----
+  SERVER_IP: "stallion-predictable.tun.ply.gg",
+  SERVER_PORT: 25565,
+  SERVER_VERSION: "Java 26.3",
+  MAX_PLAYERS: 200,
+
+  // ---- BEDROCK ----
+  BEDROCK_IP: "stallion-germans.tun.ply.gg",
+  BEDROCK_PORT: 19132,
+  BEDROCK_VERSION: "Bedrock (latest)",
+
+  DISCORD_URL: "#", DISCORD_GUILD_ID: "",      // guild id enables live member count (Server Settings > Widget)
+  STORE_URL: "#",
+  STATUS_API: "https://api.mcstatus.io/v2/status/java/",        // Java status
+  STATUS_API_BEDROCK: "https://api.mcstatus.io/v2/status/bedrock/", // Bedrock status
   DISCORD_URL: "#", DISCORD_GUILD_ID: "",      // guild id enables live member count (Server Settings > Widget)
   STORE_URL: "#",
   STATUS_API: "https://api.mcstatus.io/v2/status/java/",  // swap for your own API if you like
