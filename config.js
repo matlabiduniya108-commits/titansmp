@@ -1,7 +1,7 @@
 /* ===== EDIT EVERYTHING HERE ===== */
 window.TITAN = {
-  SERVER_IP: "stallion-predictable.tun.ply.gg", SERVER_PORT: 25565, SERVER_VERSION: "Java 26.3", MAX_PLAYERS: 200,
-  BEDROCK_IP: "stallion-germans.tun.ply.gg", BEDROCK_PORT: 19132,
+  SERVER_IP: "woody-govt.tun.ply.gg", SERVER_PORT: 25565, SERVER_VERSION: "Java 26.3", MAX_PLAYERS: 200,
+  BEDROCK_IP: "woody-orchard.tun.ply.gg", BEDROCK_PORT: 19132,
   DISCORD_URL: "https://discord.gg/V4X7XchJz", DISCORD_GUILD_ID: "1576164785307783349",      // guild id enables live member count (Server Settings > Widget)
   STORE_URL: "#",
   STATUS_API: "https://api.mcstatus.io/v2/status/java/",  // swap for your own API if you like
